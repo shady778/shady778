@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="186" viewBox="0 0 584 186" fill="none">
+  <rect width="584" height="186" rx="14" fill="#111215" />
+  <rect x="0.75" y="0.75" width="582.5" height="184.5" rx="13.25" stroke="#27272A" stroke-width="1.5" />
+
+  <circle cx="28" cy="32" r="5" fill="#F59E0B" />
+  <text x="42" y="36.5" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">
+    Mongez (AI Study Planner)
+  </text>
+  <rect x="462" y="20" width="98" height="24" rx="6" fill="#18191D" stroke="#2E3038" />
+  <text x="511" y="36" text-anchor="middle" fill="#FCD34D" font-family="ui-monospace, monospace" font-size="11" font-weight="600">
+    iOS · SwiftUI
+  </text>
+
+  <text x="24" y="72" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">
+    AI Agent recalculating study roadmaps with Google Calendar OAuth
+  </text>
+  <text x="24" y="94" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">
+    sync + Vector DB &amp; Gemini 1.5 Flash multimodal summaries.
+  </text>
+
+  <line x1="24" y1="122" x2="560" y2="122" stroke="#27272A" />
+
+  <g transform="translate(24, 138)">
+    <rect width="126" height="26" rx="6" fill="#18191D" stroke="#27272A" />
+    <text x="63" y="17" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="11">Gemini 1.5 Flash</text>
+  </g>
+  <g transform="translate(158, 138)">
+    <rect width="92" height="26" rx="6" fill="#18191D" stroke="#27272A" />
+    <text x="46" y="17" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="11">Vector DB</text>
+  </g>
+  <g transform="translate(258, 138)">
+    <rect width="68" height="26" rx="6" fill="#18191D" stroke="#27272A" />
+    <text x="34" y="17" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="11">OAuth</text>
+  </g>
+  <text x="560" y="155" text-anchor="end" fill="#F59E0B" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">
+    View Repo →
+  </text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="186" viewBox="0 0 584 186" fill="none">
+  <rect width="584" height="186" rx="14" fill="#111215" />
+  <rect x="0.75" y="0.75" width="582.5" height="184.5" rx="13.25" stroke="#27272A" stroke-width="1.5" />
+
+  <circle cx="28" cy="32" r="5" fill="#A855F7" />
+  <text x="42" y="36.5" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700">
+    Zenith Weather App
+  </text>
+  <rect x="436" y="20" width="124" height="24" rx="6" fill="#18191D" stroke="#2E3038" />
+  <text x="498" y="36" text-anchor="middle" fill="#D8B4FE" font-family="ui-monospace, monospace" font-size="11" font-weight="600">
+    Android · Kotlin
+  </text>
+
+  <text x="24" y="72" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">
+    Native Android weather application with animated UI, location-
+  </text>
+  <text x="24" y="94" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">
+    based forecasts, and lifecycle-aware MVVM + LiveData architecture.
+  </text>
+
+  <line x1="24" y1="122" x2="560" y2="122" stroke="#27272A" />
+
+  <g transform="translate(24, 138)">
+    <rect width="74" height="26" rx="6" fill="#18191D" stroke="#27272A" />
+    <text x="37" y="17" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="11">Kotlin</text>
+  </g>
+  <g transform="translate(106, 138)">
+    <rect width="68" height="26" rx="6" fill="#18191D" stroke="#27272A" />
+    <text x="34" y="17" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="11">MVVM</text>
+  </g>
+  <g transform="translate(182, 138)">
+    <rect width="84" height="26" rx="6" fill="#18191D" stroke="#27272A" />
+    <text x="42" y="17" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, monospace" font-size="11">LiveData</text>
+  </g>
+  <text x="560" y="155" text-anchor="end" fill="#C084FC" font-family="ui-monospace, monospace" font-size="11.5" font-weight="600">
+    View Repo →
+  </text>
+</svg>

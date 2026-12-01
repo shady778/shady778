@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
+  <rect width="1200" height="310" rx="18" fill="#111215" />
+  <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="17.25" stroke="#27272A" stroke-width="1.5" />
+
+  <!-- Top macOS-style bar -->
+  <rect x="1" y="1" width="1198" height="40" rx="17" fill="#16171B" />
+  <rect x="1" y="28" width="1198" height="13" fill="#16171B" />
+  <line x1="1" y1="41" x2="1199" y2="41" stroke="#27272A" stroke-width="1" />
+
+  <circle cx="26" cy="21" r="5" fill="#FF5F56" />
+  <circle cx="44" cy="21" r="5" fill="#FFBD2E" />
+  <circle cx="62" cy="21" r="5" fill="#27C93F" />
+
+  <text x="600" y="25" text-anchor="middle" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500">
+    ShadyRamadan.xcodeproj — Swift 6 · iOS 18
+  </text>
+
+  <!-- Live Build Succeeded indicator -->
+  <g transform="translate(1018, 12)">
+    <rect width="160" height="20" rx="10" fill="#1F2421" stroke="#22C55E" stroke-opacity="0.35" />
+    <circle cx="14" cy="10" r="3.5" fill="#22C55E">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="26" y="13.5" fill="#86EFAC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">
+      Build Succeeded
+    </text>
+  </g>
+
+  <!-- Left Content -->
+  <text x="48" y="92" fill="#F05138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6">
+    IOS &amp; MOBILE APP DEVELOPER
+  </text>
+
+  <text x="48" y="144" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2">
+    Shady Ramadan Ebrahim
+  </text>
+
+  <text x="48" y="182" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400">
+    Building resilient native iOS apps with SwiftUI, UIKit, SwiftData &amp; Clean Architecture.
+  </text>
+  <text x="48" y="208" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    ITI 9-Month Mobile Native Graduate · Alexandria, Egypt (Open to relocate)
+  </text>
+
+  <!-- Bottom Meta Chips -->
+  <g transform="translate(48, 240)">
+    <rect width="198" height="32" rx="8" fill="#F05138" fill-opacity="0.14" stroke="#F05138" stroke-opacity="0.5" />
+    <text x="99" y="20.5" text-anchor="middle" fill="#FF8A75" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+      Apple Swift Certified
+    </text>
+  </g>
+
+  <g transform="translate(258, 240)">
+    <rect width="236" height="32" rx="8" fill="#18191D" stroke="#2E3038" />
+    <text x="118" y="20.5" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500">
+      shady-ramadan.vercel.app
+    </text>
+  </g>
+
+  <g transform="translate(506, 240)">
+    <rect width="154" height="32" rx="8" fill="#18191D" stroke="#2E3038" />
+    <text x="77" y="20.5" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="500">
+      B.Sc. CompEng 3.36
+    </text>
+  </g>
+
+  <!-- Right-side Xcode Swift Code Card -->
+  <g transform="translate(768, 66)">
+    <rect width="388" height="212" rx="12" fill="#16171B" stroke="#27272A" stroke-width="1.2" />
+    <text x="20" y="30" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Profile.swift</text>
+    <line x1="0" y1="42" x2="388" y2="42" stroke="#27272A" />
+
+    <text x="20" y="68" fill="#F05138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">@Observable</text>
+    <text x="20" y="90" fill="#F05138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">final class</text>
+    <text x="110" y="90" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">ShadyRamadan {</text>
+
+    <text x="36" y="114" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">let</text>
+    <text x="64" y="114" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">primary =</text>
+    <text x="136" y="114" fill="#4ADE80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"Swift · SwiftUI · UIKit"</text>
+
+    <text x="36" y="136" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">let</text>
+    <text x="64" y="136" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">data    =</text>
+    <text x="136" y="136" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"SwiftData · Core Data"</text>
+
+    <text x="36" y="158" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">let</text>
+    <text x="64" y="158" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">arch    =</text>
+    <text x="136" y="158" fill="#FBBF24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[.clean, .mvvm, .mvp]</text>
+
+    <text x="36" y="180" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">let</text>
+    <text x="64" y="180" fill="#E4E4E7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">cross   =</text>
+    <text x="136" y="180" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"Flutter · Kotlin"</text>
+
+    <text x="20" y="200" fill="#FAFAFA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">}</text>
+    <rect x="34" y="189" width="7" height="14" rx="1" fill="#F05138">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
