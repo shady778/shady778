@@ -9,7 +9,7 @@
       GitHub Telemetry · @shady778
     </text>
     <text x="538" y="30" text-anchor="end" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">
-      Updated Dec 01, 2026
+      Updated Dec 07, 2026
     </text>
     <line x1="20" y1="44" x2="540" y2="44" stroke="#27272A" />
 
@@ -48,12 +48,12 @@
         <rect width="516" height="10" rx="5" />
       </clipPath>
       <g clip-path="url(#barClip)">
-        <rect x="0" y="0" width="229" height="10" fill="#F05138" /><rect x="229" y="0" width="172" height="10" fill="#A97BFF" /><rect x="401" y="0" width="57" height="10" fill="#00B4AB" /><rect x="458" y="0" width="58" height="10" fill="#B07219" />
+        <rect x="0" y="0" width="206" height="10" fill="#F05138" /><rect x="206" y="0" width="155" height="10" fill="#A97BFF" /><rect x="361" y="0" width="52" height="10" fill="#00B4AB" /><rect x="413" y="0" width="103" height="10" fill="#B07219" />
       </g>
     </g>
 
     <g transform="translate(28, 92)">
-      <g transform="translate(0, 0)"><circle cx="6" cy="8" r="5" fill="#F05138" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Swift</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">44% (4)</text></g><g transform="translate(260, 0)"><circle cx="6" cy="8" r="5" fill="#A97BFF" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Kotlin</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">33% (3)</text></g><g transform="translate(0, 28)"><circle cx="6" cy="8" r="5" fill="#00B4AB" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Dart</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">11% (1)</text></g><g transform="translate(260, 28)"><circle cx="6" cy="8" r="5" fill="#B07219" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Java</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">11% (1)</text></g>
+      <g transform="translate(0, 0)"><circle cx="6" cy="8" r="5" fill="#F05138" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Swift</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">40% (4)</text></g><g transform="translate(260, 0)"><circle cx="6" cy="8" r="5" fill="#A97BFF" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Kotlin</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">30% (3)</text></g><g transform="translate(0, 28)"><circle cx="6" cy="8" r="5" fill="#00B4AB" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Dart</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">10% (1)</text></g><g transform="translate(260, 28)"><circle cx="6" cy="8" r="5" fill="#B07219" /><text x="20" y="12" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="12.5" font-weight="600">Java</text><text x="150" y="12" fill="#71717A" font-family="ui-monospace, monospace" font-size="12">10% (1)</text></g>
     </g>
   </g>
 </svg>
