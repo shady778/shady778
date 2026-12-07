@@ -38,3 +38,4 @@ jobs:
           git add assets/stats.svg
           git diff --staged --quiet || git commit -m "chore: update live GitHub telemetry SVG"
           git push
+
