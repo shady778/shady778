@@ -18,40 +18,40 @@
 
 ### Selected Applications
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/shady778/NexCart">
-        <img src="./assets/card-nexcart.svg" alt="NexCart iOS App" width="100%" />
+        <img src="./assets/card-nexcart.svg" alt="NexCart iOS App" width="440" />
       </a>
     </td>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/Mongez-App/Mongez-ios/tree/Base/dev">
-        <img src="./assets/card-mongez.svg" alt="Mongez AI Study Planner" width="100%" />
+        <img src="./assets/card-mongez.svg" alt="Mongez AI Study Planner" width="440" />
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/shady778/WeatherCastApp">
-        <img src="./assets/card-weathercast.svg" alt="WeatherCast iOS App" width="100%" />
+        <img src="./assets/card-weathercast.svg" alt="WeatherCast iOS App" width="440" />
       </a>
     </td>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/shady778/Sporty">
-        <img src="./assets/card-matchpulse.svg" alt="Match Pulse iOS App" width="100%" />
+        <img src="./assets/card-matchpulse.svg" alt="Match Pulse iOS App" width="440" />
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/shady778/Flutter-crypto-project">
-        <img src="./assets/card-crypto.svg" alt="Crypto Tracker Flutter App" width="100%" />
+        <img src="./assets/card-crypto.svg" alt="Crypto Tracker Flutter App" width="440" />
       </a>
     </td>
-    <td width="50%">
+    <td width="50%" align="center">
       <a href="https://github.com/shady778/Zenith_Weather_App">
-        <img src="./assets/card-zenith.svg" alt="Zenith Weather Android App" width="100%" />
+        <img src="./assets/card-zenith.svg" alt="Zenith Weather Android App" width="440" />
       </a>
     </td>
   </tr>
